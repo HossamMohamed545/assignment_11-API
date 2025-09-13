@@ -1,0 +1,41 @@
+header{
+    background-image: url(../images/tim-mossholder-K9eryxdBdHg-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    overflow-x:hidden ;
+}
+.result{
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
+
+h1 {
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+h1 .weather {
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h1 .at-your {
+  font-weight: 400;
+  color: #ddd;
+  margin: 0 10px;
+}
+
+h1 .fingertips {
+  background: linear-gradient(90deg, #0f2027, #2c5364, #203a43);
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: 700;
+}
